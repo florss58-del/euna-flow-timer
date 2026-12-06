@@ -83,7 +83,7 @@ const ZOOM_MIN = 0.5
 const ZOOM_MAX = 2.0
 const ZOOM_STEP = 0.15
 
-const BASE_TITLE = 'Euna Flow - 집중의 시간'
+const BASE_TITLE = '타이머 · Euna Flow | 은아모아'
 
 function loadState(key, fallback) {
   try {
