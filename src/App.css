@@ -1055,3 +1055,14 @@ body {
 .app.light .preset-btn.active {
   color: #fff;
 }
+
+/* 2026-12-07 휴대폰 폭 — 단추 글자가 한 글자씩 세로로 쌓이던 것.
+   왼쪽 탭 옆 약 300px 칸에 여백 32px 단추 셋이 들어가 눌리고, 한글은 아무 글자 사이에서나 줄이 바뀌었다 */
+.action-btn, .preset-btn { white-space: nowrap; word-break: keep-all; }
+.btn-row { flex-wrap: wrap; justify-content: center; }
+@media (max-width: 600px) {
+  .btn-row { gap: 10px; }
+  .action-btn { padding: 12px 16px; font-size: 15px; }
+  .preset-row { gap: 6px; flex-wrap: wrap; }
+  .preset-btn { padding: 7px 12px; }
+}
