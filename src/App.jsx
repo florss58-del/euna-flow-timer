@@ -367,9 +367,9 @@ export default function App() {
       </div>
       </div>
       <footer className="footer">
-        <a className="footer-link" href="https://duon.ai.kr/tools.html">← 수업 도구</a>
+        <a className="footer-link" href="/tools.html">← 수업 도구</a>
         <span className="footer-sep">·</span>
-        <span>© 2026 EUNACLASS</span>
+        <span>© 2026 은아모아(EUNAMOA)</span>
         <span className="footer-sep">·</span>
         <span>AI Learning Tools for Education</span>
       </footer>
