@@ -2,6 +2,12 @@
 
 최종 갱신: 2026-07-12
 
+> **2026-12-07부터 타이머는 은아모아 안 `https://eunamoa.com/timer/` 에서 서비스한다.** 이 폴더에서 빌드(`base: '/timer/'`)해
+> `dist/` 를 `Y:\claude\EUNAMOA\timer/` 로 통째로 옮기고 은아모아를 배포한다(절차 · 함정은 EUNAMOA `CLAUDE.md`).
+> 옛 주소 `timer.duon.ai.kr` · `timer.eunamoa.com` 은 은아모아 `vercel.json` 이 `/timer/` 로 308.
+> 옛 Vercel 프로젝트 `euna-flow-timer-w8j9` 는 **2026-12-08 삭제**했다(`.vercel/project.json` 도 지움). GitHub push 는 이제 아무것도 배포하지 않는다.
+> 아래는 옮기기 전 기록이다.
+
 ## 한 줄 요약
 
 Vite + React 시계·타이머 웹앱 “Euna Flow”. https://timer.duon.ai.kr 에서 서비스 중이고,
